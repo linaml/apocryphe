@@ -3,7 +3,7 @@
 
 [Apocryphe](https://apocryphe.cloud.run) est un jeu littéraire qui confronte des phrases tirées de romans français (XVIe–XXe siècle) à des pastiches générés par un modèle de langage. À chaque tour, le joueur identifie le texte authentique avant de découvrir son auteur, son œuvre et son année de publication.
 
-**[▶ Jouer à Apocryphe](https://apocryphe.cloud.run)**
+**[ Jouer à Apocryphe](https://apocryphe.cloud.run)**
 
 ![Gameplay d'Apocryphe](apocryphe_gameplay.gif)
 
