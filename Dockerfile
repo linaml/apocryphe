@@ -8,8 +8,7 @@ RUN pnpm install --frozen-lockfile
 
 COPY frontend/ .
 
-# Remplace vite.config.ts par la version prod avant le build
-RUN cp vite.config.prod.ts vite.config.ts && pnpm build
+RUN pnpm build
 
 FROM python:3.13-slim
 WORKDIR /app
